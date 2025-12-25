@@ -1,4 +1,4 @@
-import dio.desafio.dominio.*;
+package dio.desafio.dominio;
 
 import java.time.LocalDate;
 import java.util.LinkedHashSet;
